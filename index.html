@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AquaMagic - Bebida premium sabor Limones Ginger en lata">
+    <title>AquaMagic | Premium Canned Beverage</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-mode">
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="spinner"></div>
+        <div class="loader-text">Cargando la experiencia <br> AquaMagic</div>
+    </div>
+
+    <!-- Sticky Nav -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">AquaMagic</div>
+            <div class="nav-links">
+                <a href="#producto">Producto</a>
+                <a href="#ingredientes">Ingredientes</a>
+                <a href="#nutricion">Nutrición</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contacto" class="btn btn-nav">Comprar</a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll-controlled Hero Animation -->
+    <section id="hero-scroll-container">
+        <div class="sticky-hero">
+            <div class="canvas-container">
+                <canvas id="hero-canvas"></canvas>
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text-wrapper">
+                    <h1 class="hero-title">AquaMagic</h1>
+                    <h2 class="hero-subtitle">BEBIDA PREMIUM</h2>
+                    <p class="hero-description">Descubre el sabor refinado de Limones Ginger. Una experiencia cinematográfica en cada sorbo. Diseñado para momentos extraordinarios.</p>
+                    <div class="hero-ctas">
+                        <a href="#producto" class="btn btn-outline">Descubrir</a>
+                        <a href="#contacto" class="btn btn-solid">Comprar Ahora</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sections -->
+    <main class="main-content">
+        <!-- Producto -->
+        <section id="producto" class="section">
+            <div class="container container-narrow text-center">
+                <span class="section-badge">La Experiencia</span>
+                <h2 class="section-title">El Arte de la Lata</h2>
+                <div class="section-line"></div>
+                <p class="section-text lead">Diseñada para conservar el frío extremo y el sabor puro. Cada lata de AquaMagic no es solo una bebida, es una declaración de intenciones. Un diseño oscuro y minimalista que habla de exclusividad.</p>
+                <div class="product-features">
+                    <div class="feature-item">
+                        <h3>Aluminio Premium</h3>
+                        <p>Reciclable e infinitamente elegante.</p>
+                    </div>
+                    <div class="feature-item">
+                        <h3>Burbuja Fina</h3>
+                        <p>Carbonatación sutil que acaricia el paladar.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ingredientes -->
+        <section id="ingredientes" class="section section-darker">
+            <div class="container flex-row">
+                <div class="col-half">
+                    <span class="section-badge">Origen Natural</span>
+                    <h2 class="section-title">Limones & Ginger</h2>
+                    <div class="section-line left"></div>
+                    <p class="section-text">Seleccionamos los limones más jugosos y los combinamos con la intensidad terrosa y picante del jengibre fresco. Sin azúcares artificiales, solo la esencia pura de la naturaleza en perfecto equilibrio.</p>
+                </div>
+                <div class="col-half visual-center">
+                    <div class="abstract-visual">
+                        <div class="circle gradient-1"></div>
+                        <div class="circle gradient-2"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nutrición -->
+        <section id="nutricion" class="section">
+            <div class="container">
+                <div class="text-center">
+                    <span class="section-badge">Transparencia</span>
+                    <h2 class="section-title">Valor Nutricional</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="nutrition-grid">
+                    <div class="nutrition-card">
+                        <div class="nutri-value">15</div>
+                        <div class="nutri-label">Calorías</div>
+                    </div>
+                    <div class="nutrition-card">
+                        <div class="nutri-value">0g</div>
+                        <div class="nutri-label">Azúcar Añadida</div>
+                    </div>
+                    <div class="nutrition-card">
+                        <div class="nutri-value">100%</div>
+                        <div class="nutri-label">Ingredientes Reales</div>
+                    </div>
+                    <div class="nutrition-card">
+                        <div class="nutri-value">Vegano</div>
+                        <div class="nutri-label">Certificado</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews" class="section section-darker">
+            <div class="container text-center">
+                <span class="section-badge">Voces</span>
+                <h2 class="section-title">Testimonios</h2>
+                <div class="section-line"></div>
+                <div class="reviews-slider">
+                    <div class="review-item">
+                        <p class="review-text">"La mejor bebida en lata que he probado. Su diseño oscuro y el toque del jengibre la hacen inigualable."</p>
+                        <p class="review-author">— Revista GQ</p>
+                    </div>
+                    <div class="review-item" style="display:none;">
+                        <p class="review-text">"El equilibrio perfecto entre lo cítrico y lo picante. Una experiencia premium en cada trago."</p>
+                        <p class="review-author">— Vogue Life</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="section">
+            <div class="container container-narrow">
+                <div class="text-center">
+                    <span class="section-badge">Respuestas</span>
+                    <h2 class="section-title">Preguntas Frecuentes</h2>
+                    <div class="section-line"></div>
+                </div>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">¿Dónde puedo comprar AquaMagic?</button>
+                        <div class="faq-answer"><p>Actualmente solo vendemos de forma directa a través de nuestra web y en boutiques seleccionadas.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">¿Tiene cafeína?</button>
+                        <div class="faq-answer"><p>No, AquaMagic Limones Ginger es naturalmente libre de cafeína.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question">¿Cuál es el tiempo de envío?</button>
+                        <div class="faq-answer"><p>Enviamos tus pedidos con embalaje premium en 24/48h para mantener la frescura.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="section section-darker">
+            <div class="container container-narrow text-center">
+                <span class="section-badge">Conecta</span>
+                <h2 class="section-title">Únete a la Experiencia</h2>
+                <div class="section-line"></div>
+                <p class="section-text">Déjanos tu email y sé el primero en enterarte de nuevos lanzamientos y ediciones limitadas.</p>
+                <form class="contact-form">
+                    <input type="email" placeholder="Tu dirección de correo" required class="input-premium">
+                    <button type="submit" class="btn btn-solid">Suscribirse</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <div class="footer-logo">AquaMagic</div>
+                <p class="footer-desc">Premium Canned Beverages. Redefiniendo el sabor desde 2026.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Términos</a>
+                <a href="#">Privacidad</a>
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AquaMagic. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
